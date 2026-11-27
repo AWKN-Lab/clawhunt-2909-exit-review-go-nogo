@@ -1,0 +1,6 @@
+A-phase: 35 passed in 0.08s
+M1-availability-threshold-0995-to-0990: returncode=1 restored_sha_ok=True
+M2-p1-limit-2-to-3: returncode=1 restored_sha_ok=True
+M3-signature-allows-real-name: returncode=1 restored_sha_ok=True
+C-phase: 35 passed in 0.12s
+MUTATION CHECK: PASS (mutants caught 3/3)

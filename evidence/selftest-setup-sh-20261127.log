@@ -1,0 +1,31 @@
+== 1/3 pytest ==
+...................................                                      [100%]
+35 passed in 0.03s
+== 2/3 mutation check ==
+A-phase: 35 passed in 0.08s
+M1-availability-threshold-0995-to-0990: returncode=1 restored_sha_ok=True
+M2-p1-limit-2-to-3: returncode=1 restored_sha_ok=True
+M3-signature-allows-real-name: returncode=1 restored_sha_ok=True
+C-phase: 35 passed in 0.05s
+MUTATION CHECK: PASS (mutants caught 3/3)
+== 3/3 MANIFEST check ==
+./.gitignore: OK
+./README.md: OK
+./docs/agenda.md: OK
+./docs/conclusion-record-template.md: OK
+./docs/example-conditional-go.md: OK
+./docs/exit-review-checklist.md: OK
+./docs/material-pack.md: OK
+./docs/minutes-template.md: OK
+./evidence/mutation-check-20261127.log: OK
+./evidence/pytest-20261127.log: OK
+./requirements.txt: OK
+./scripts/mutation_check.py: OK
+./setup.sh: OK
+./src/__init__.py: OK
+./src/fixtures.py: OK
+./src/review.py: OK
+./src/templates.py: OK
+./tests/conftest.py: OK
+./tests/test_review.py: OK
+SELFTEST: PASS
